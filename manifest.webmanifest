@@ -1,0 +1,13 @@
+{
+  "name": "カレー手帖",
+  "short_name": "カレー手帖",
+  "description": "東京・神奈川 スパイス巡礼マップ",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FBEFD7",
+  "theme_color": "#F4900C",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
